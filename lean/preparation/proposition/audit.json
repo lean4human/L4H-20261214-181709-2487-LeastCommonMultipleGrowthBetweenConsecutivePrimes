@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零号和一号 Lean 素数是二和三，纸面首例的左前缀截至二，右前缀也截至二，比较为二严格小于四。自然数减一在任何相邻素数对处均无截断失真。",
+      "clause": "strict-prefix-lcm-bound",
+      "conclusion": "左侧截止于下一素数的前一整数，右侧用当前素数乘以截至当前素数的前缀最小公倍数。两份题面和 Lean 均为严格小于，达到阈值也构成否证。",
+      "definitions": "闭区间 Finset.Icc 1 n 的元素按恒等函数取有限最小公倍数，恰是原文从一到 n 的前缀。Nat.nth Nat.Prime 按自然数顺序枚举全部素数。",
+      "dependencies": "目标只导入 Mathlib，使用有限自然数闭区间和最小公倍数，以及 Nat.nth 与素性谓词。其结构与固定 Formal Conjectures 声明一致，有限计算只供文献补充。",
+      "hypotheses": "原书用正素数下标，Lean 用零起的自然数下标。素数无穷保证存在每个当前项与后一项，两个前缀上端也均为正。目标无素数间隙长度或素数幂个数前提。",
+      "nonvacuity": "素数无穷保证每个下标产生真实相邻素数对。首例虽没有中间整数，仍按同一前缀定义给出非空计算。首例通过只核对取值端点。",
+      "quantifiers": "对每个自然数 k 比较零基素数序列中相邻的第 k 和第 k 加一项。令纸面下标等于 k 加一，就逐一覆盖原书给出的所有正下标。",
+      "scope_and_credit": "Paul Erdős 与 Ronald Graham 的第一条陈列不等式是本题。平方根区间的素数幂比值另有对象和量词问题，有限计算的报告归功于 Zeraoulia Rafik 与 bhowerton。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4e3b70a2249390199701873572ea18f9c5386607ef23994cb515e9cf741943ff",
+  "repository": "lean4human/L4H-20261214-181709-2487-LeastCommonMultipleGrowthBetweenConsecutivePrimes",
+  "reviewer_operation": "site-review-6u0WBtKd0mL7c7_XhzGnZztOWDqto5kDjRwVVquAEDE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "ErGr80 印刷第 91 页最小公倍数段开头定义前缀与素数下标，第一条陈列式连同随后对每个下标的措辞构成完整猜想。Lean 的全称严格上界与之对应，否定给出一对达到或超过阈值的相邻素数。后文平方根区间讨论另用仅含高次素数幂的最小公倍数。",
+  "source_digest": "5f736197d1277ea344adaa6fd72c7c0bb9329a86ff55b9e2c88e39aa85acd4ae",
+  "target_id": "proposition"
+}
