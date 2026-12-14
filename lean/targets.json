@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-181709-2487-LeastCommonMultipleGrowthBetweenConsecutivePrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8b686d282201f4fe9e0a804b723457c7f5403b7b66897538f26c784eacc2f6d4",
+      "source": {
+        "revision": "ff062f62c599fb60e9a196daee875c40571029fe",
+        "path": "README.md",
+        "sha256": "22651ac8ec6bd973678324a105ab5556e7d348d90a322e8bafbed4a319c18b6c",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 9, Miscellaneous Problems, printed page 91, the first displayed inequality in the paragraph on prefix least common multiples.",
+        "prior_credit": "Paul Erdős and Ronald L. Graham proposed the strict bound in 1980. Formal Conjectures records the statement. Zeraoulia Rafik and bhowerton report finite checks. The cited material supplies finite evidence and leaves the full conjecture unresolved."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does this strict inequality hold for every prime index $k\\ge 1$?\n\n$$\nA_{p_{k+1}-1}<p_k A_{p_k}.\n$$\n\nThe public index and the fixed Formal Conjectures revision record the conjecture. The cited computations cover bounded ranges, and the full conjecture remains unresolved in the cited sources.\n\nOriginal wording. “Denote by \\(A_n\\) the least common multiple of the integers \\(\\{1,2,\\ldots,n\\}\\) and let \\(p_k\\) denote the \\(k^{\\mathrm{th}}\\) prime. Almost certainly\n\n\\[\nA_{p_{k+1}-1} < p_k A_{p_k}\n\\]\n\nmust hold for every \\(k\\) but the proof of this is certainly beyond our ability, in fact, for two reasons (at least).”",
+          "title": "Erdős Problem 458 on Least Common Multiple Growth Between Consecutive Primes",
+          "value": "A formal target fixes the endpoints and strict threshold for the least common multiple across a prime gap. It makes any violating consecutive prime pair a precise disproof."
+        },
+        "zh": {
+          "statement": "对每个素数下标 $k\\ge 1$，下列严格不等式是否成立？\n\n$$\nA_{p_{k+1}-1}<p_k A_{p_k}.\n$$\n\n公开索引和固定版本的 Formal Conjectures 收录了这一猜想。引文中的计算覆盖有限范围，所引资料尚未解决全称命题。\n\n原文引句。 “Denote by \\(A_n\\) the least common multiple of the integers \\(\\{1,2,\\ldots,n\\}\\) and let \\(p_k\\) denote the \\(k^{\\mathrm{th}}\\) prime. Almost certainly\n\n\\[\nA_{p_{k+1}-1} < p_k A_{p_k}\n\\]\n\nmust hold for every \\(k\\) but the proof of this is certainly beyond our ability, in fact, for two reasons (at least).”",
+          "title": "Erdős 第 458 题的相邻素数间最小公倍数增长上界",
+          "value": "形式化固定素数间隙两端的取值和最小公倍数的严格上界。任何违反上界的相邻素数对都能精确否证命题。"
+        }
+      }
+    }
+  }
 }
